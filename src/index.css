@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@layer base {
+  * {
+    border-color: rgba(245, 239, 230, 0.9);
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+
+  .font-serif, .font-display-serif {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', 'Quicksand', sans-serif;
+  }
+}
+
+/* Custom Soft Pastel Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 155, 155, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 155, 155, 0.6);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(234, 209, 255, 0.25);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(234, 209, 255, 0.45);
+}
+
+/* Aesthetic Floating Animation */
+@keyframes floatGentle {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-4px) rotate(1deg);
+  }
+}
+
+.animate-float-gentle {
+  animation: floatGentle 4s ease-in-out infinite;
+}
+
+@keyframes pulseSoft {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.03);
+  }
+}
+
+.animate-pulse-soft {
+  animation: pulseSoft 3s ease-in-out infinite;
+}
+
+/* Artistic Flair Warm Background Pattern */
+.bg-artistic-canvas {
+  background-color: #FFFBF5;
+  background-image: 
+    radial-gradient(at 10% 10%, rgba(255, 214, 236, 0.5) 0px, transparent 45%),
+    radial-gradient(at 90% 15%, rgba(177, 225, 255, 0.45) 0px, transparent 45%),
+    radial-gradient(at 50% 50%, rgba(253, 240, 213, 0.35) 0px, transparent 50%),
+    radial-gradient(at 85% 85%, rgba(208, 244, 222, 0.45) 0px, transparent 45%),
+    radial-gradient(at 15% 90%, rgba(234, 209, 255, 0.4) 0px, transparent 45%);
+}
+
+.dark .bg-artistic-canvas {
+  background-color: #151120;
+  background-image: 
+    radial-gradient(at 10% 10%, rgba(94, 23, 56, 0.3) 0px, transparent 45%),
+    radial-gradient(at 90% 15%, rgba(20, 52, 85, 0.3) 0px, transparent 45%),
+    radial-gradient(at 50% 50%, rgba(30, 24, 46, 0.4) 0px, transparent 50%),
+    radial-gradient(at 85% 85%, rgba(20, 60, 40, 0.3) 0px, transparent 45%),
+    radial-gradient(at 15% 90%, rgba(68, 30, 95, 0.3) 0px, transparent 45%);
+}
+
+/* Artistic Flair Asymmetric Bubbles */
+.bubble-artistic-received {
+  border-radius: 6px 30px 30px 30px;
+}
+
+.bubble-artistic-sent {
+  border-radius: 30px 6px 30px 30px;
+}

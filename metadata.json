@@ -1,0 +1,6 @@
+{
+  "name": "Pastel Haven Chat",
+  "description": "An aesthetic, pastel-themed real-time chatroom app with customizable avatars, cute sticker packs, doodle canvas, sound effects, dark mode, and JSON persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
